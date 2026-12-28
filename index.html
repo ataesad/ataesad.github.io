@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Esad, solar tracker engineer</title>
+<meta name="claude:search" content="Personal CV website of a solar engineer in Houston. One page with a drawn row of solar trackers that turn towards the sun as the pointer moves, followed by work experience, skills, education and contact. Resume, portfolio, personal site.">
+<meta name="description" content="Esad is a materials engineer in Houston, Texas, working in technical pre-sales for utility-scale solar trackers.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101a2b);--ink:light-dark(#14213d,#eef3f8);--mut:light-dark(#50607a,#a9b6c8);--line:light-dark(#cdd5de,#31405a);--sky:light-dark(#8ecbf0,#1d4a6e);--land:light-dark(#e2bd63,#7d6328);--sun:#ff5a1f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}h2{font-size:32px;line-height:1.1;font-weight:700;letter-spacing:-.01em}h3{font-size:21px;line-height:1.25;font-weight:700}
+a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.w{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
+/* Doldurulacak yerler: metni yazınca class="todo" kısmını silin */
+.todo{border-bottom:2px dashed var(--sun)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+
+<style>
+.hero{background:var(--sky)}.hero nav{display:flex;justify-content:flex-end;gap:22px;padding-block:14px}.hero nav a{min-height:44px;display:flex;align-items:center;font-weight:500}
+.hero h1{font-size:52px;line-height:1;letter-spacing:-.025em;font-weight:700;padding-top:18px}
+.hero p{font-size:21px;line-height:1.4;max-width:34ch;margin-top:14px}
+#row{display:block;width:100%;height:clamp(230px,34vw,380px);touch-action:pan-y}#row .p{transition:transform .25s ease-out}
+</style>
+<header class="hero"><div class="w"><nav aria-label="Page"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<h1>Esad <span class="todo">Surname</span></h1><p>Materials engineer in Houston, Texas. I help win utility-scale solar projects with the right tracker design.</p></div>
+<svg id="row" viewBox="0 0 1200 380" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A row of solar trackers turned towards the sun"></svg></header>
+
+<style>
+section{padding-block:clamp(44px,6vw,76px)}
+.job{display:grid;grid-template-columns:190px minmax(0,1fr);gap:8px 40px;padding-block:28px;border-top:1px solid var(--line)}.job:first-of-type{margin-top:28px}
+.job time{font-weight:500;color:var(--mut)}.job .co{color:var(--mut);margin-top:2px}.job ul{padding-inline-start:20px;margin-top:12px;max-width:64ch}.job li{margin-bottom:6px}
+@media(max-width:680px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main><section id="work"><div class="w"><h2>Work</h2>
+<article class="job"><time>2026 to present</time><div><h3>Manager, Technical Pre-Sales Support, Tracker</h3><p class="co">Qcells EPC, Houston, Texas</p><ul><li>Lead technical pre-sales for single-axis trackers on utility-scale projects.</li><li>Prepare customer presentations, technical answers and proposal inputs.</li><li>Work between customers, sales and the tracker engineering team.</li></ul></div></article>
+<article class="job"><time>2023 to 2026</time><div><h3>Sales Engineer</h3><p class="co">PVHardware, Houston, Texas</p><ul><li>Prepared tracker proposals for utility-scale solar plants across the United States.</li><li>Reviewed structural, foundation, design and logistics inputs and turned them into one final offer.</li><li>Managed proposal revisions with customers and handed awarded work to project managers.</li></ul></div></article>
+<article class="job"><time>2021 to 2023</time><div><h3>Project Engineer</h3><p class="co">Inojen Enerji, Türkiye</p><ul><li>Prepared turnkey proposals for rooftop and utility-scale solar projects with PVsyst and 3D design tools.</li><li>Carried out site surveys.</li><li>Took part in installations and managed crews on site.</li></ul></div></article>
+</div></section>
+
+<style>
+.sk{background:var(--ink);color:var(--bg)}.sk dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 44px;margin:28px 0 0}.sk dt{font-size:21px;font-weight:700}.sk dd{margin:6px 0 0;max-width:36ch}
+@media(max-width:800px){.sk dl{grid-template-columns:minmax(0,1fr);gap:22px}}
+.ed{display:grid;grid-template-columns:1fr 1fr;gap:44px}@media(max-width:680px){.ed{grid-template-columns:minmax(0,1fr)}}.ed p{margin-top:12px}
+.ct{background:var(--land)}.ct p{font-size:21px;margin-top:12px;max-width:40ch}.ct ul{list-style:none;padding:0;margin-top:22px;display:grid;gap:10px;font-size:19px}
+@media print{.hero nav,#row{display:none}.hero,.sk,.ct{background:none;color:#000}section{padding-block:14px}.job{padding-block:10px}body{font-size:11pt}}
+</style>
+<section id="skills" class="sk"><div class="w"><h2>Skills</h2><dl>
+<div><dt>Tracker proposals</dt><dd>Technical scope, layout inputs, pile loads and revisions, from first request to final offer.</dd></div>
+<div><dt>Solar design</dt><dd>PVsyst energy modelling, 3D design tools and site surveys.</dd></div>
+<div><dt>Customer work</dt><dd>Technical presentations and clear answers for developers and EPC teams.</dd></div></dl></div></section>
+<section><div class="w ed"><div><h2>Education</h2><p><b>B.Sc. Materials Engineering</b>, 2022<br><span class="todo">University name</span></p></div><div><h2>Languages</h2><p>Turkish and English</p></div></div></section>
+<section id="contact" class="ct"><div class="w"><h2>Contact</h2><p>For solar projects or a conversation about trackers, write to me.</p><ul><li>Email: <span class="todo">your email</span></li><li>LinkedIn: <span class="todo">your profile link</span></li></ul></div></section></main>
+
+<script>{
+const v=document.getElementById('row'),xs=[150,420,690,960,1230,-120];
+v.innerHTML=`<circle id="sun" r="44" fill="#ff5a1f"/><path d="M0 306Q300 268 620 300T1200 284V380H0Z" fill="var(--land)"/>`+xs.map(x=>`<path d="M${x} 190V330" stroke="#5d6b80" stroke-width="11"/><g class="p" style="transform-origin:${x}px 186px"><rect x="${x-104}" y="172" width="208" height="12" rx="2" fill="#14213d"/><path d="M${x-104} 173.500H${x+104}" stroke="#cfe8fa" stroke-width="3"/><circle cx="${x}" cy="190" r="10" fill="#e8edf2" stroke="#5d6b80" stroke-width="4"/></g>`).join('');
+const aim=t=>{const a=(t-.5)*110,r=a*Math.PI/180;document.getElementById('sun').setAttribute('cx',600+Math.sin(r)*430);document.getElementById('sun').setAttribute('cy',250-Math.cos(r)*185);v.querySelectorAll('.p').forEach(p=>p.style.transform=`rotate(${Math.max(-55,Math.min(55,a))}deg)`)};
+aim(.78);document.querySelector('.hero').addEventListener('pointermove',e=>aim(Math.max(0,Math.min(1,e.clientX/innerWidth))));
+}</script></body></html>
